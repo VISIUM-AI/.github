@@ -9,10 +9,14 @@ Transformar dados de marketplace em decisões — vendas, margem, anúncios e ca
 
 ---
 
+> ### ↩️ Retomando o projeto (nova sessão ou conta)?
+> **Leia primeiro:** **[`visium-brain/HANDOFF.md`](https://github.com/VISIUM-AI/visium-brain/blob/main/HANDOFF.md)** — o ponto de retomada com o estado de todo o ecossistema.
+
 ## Comece por aqui
 
 Novo no ecossistema? Leia o **[visium-brain](https://github.com/VISIUM-AI/visium-brain)** —
-a visão, as decisões (ADRs) e o conhecimento que orientam todo o resto.
+a visão, as decisões (ADRs) e o conhecimento que orientam todo o resto. Para **retomar de onde
+paramos**, o atalho é o **[HANDOFF](https://github.com/VISIUM-AI/visium-brain/blob/main/HANDOFF.md)**.
 
 ## O ecossistema
 
